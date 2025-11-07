@@ -1,0 +1,5 @@
+{
+  "name": "SmartVerify Email Verifier",
+  "description": "A professional tool to verify email addresses in bulk or individually using syntax checks, MX record lookups, and SMTP verification. Features a credit-based system, dark/light modes, and downloadable results.",
+  "requestFramePermissions": []
+}
